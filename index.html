@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Skylong | Foreign Trade &amp; Sourcing Solutions for Africa</title>
+    <title>Skylong | Foreign Trade, Sourcing &amp; Cloud Store for Africa</title>
     
     <!-- Google Fonts: Inter (body) & Playfair Display (headings) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -34,7 +34,7 @@
         }
     </script>
 
-    <!-- Custom CSS (styles.css) -->
+    <!-- Custom CSS -->
     <style>
         /* Hero Dark Blue Gradient */
         .hero-gradient {
@@ -71,7 +71,7 @@
 <body class="font-sans text-slate-700 bg-white antialiased selection:bg-brand selection:text-white">
 
     <!-- ==========================================
-         1. FIXED TOP NAVIGATION BAR
+         FIXED TOP NAVIGATION BAR
     =========================================== -->
     <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white/95 backdrop-blur-sm border-b border-slate-100">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -80,7 +80,6 @@
                 <!-- Logo -->
                 <a href="#home" class="flex items-center gap-2.5 group">
                     <div class="w-10 h-10 rounded-lg bg-brand flex items-center justify-center text-white shadow-md group-hover:bg-brand-dark transition-colors">
-                        <!-- Custom Inline SVG Logo Icon -->
                         <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path>
                         </svg>
@@ -91,12 +90,15 @@
                     </div>
                 </a>
 
-                <!-- Desktop Navigation Menu -->
-                <nav class="hidden md:flex items-center space-x-8">
+                <!-- Desktop Navigation Menu (Links directly to the 4 main sections + Home) -->
+                <nav class="hidden md:flex items-center space-x-7">
                     <a href="#home" class="text-sm font-medium text-slate-700 hover:text-brand transition-colors">Home</a>
-                    <a href="#about" class="text-sm font-medium text-slate-700 hover:text-brand transition-colors">About Us</a>
-                    <a href="#company" class="text-sm font-medium text-slate-700 hover:text-brand transition-colors">Our Company</a>
-                    <a href="#products" class="text-sm font-medium text-slate-700 hover:text-brand transition-colors">Products</a>
+                    <a href="#about" class="text-sm font-medium text-slate-700 hover:text-brand transition-colors">About Skylong</a>
+                    <a href="#products" class="text-sm font-medium text-slate-700 hover:text-brand transition-colors">Our Products</a>
+                    <a href="#cloud-store" class="text-sm font-medium text-slate-700 hover:text-brand transition-colors flex items-center gap-1.5">
+                        Cloud Store
+                        <span class="px-1.5 py-0.5 text-[10px] font-bold bg-amber-100 text-amber-700 rounded">B2B</span>
+                    </a>
                     <a href="#contact" class="px-5 py-2.5 rounded-lg bg-brand text-white text-sm font-medium hover:bg-brand-hover shadow-sm hover:shadow-md transition-all">Contact Us</a>
                 </nav>
 
@@ -116,20 +118,19 @@
         <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-slate-100 shadow-lg">
             <div class="px-4 py-4 space-y-2">
                 <a href="#home" class="mobile-link block px-4 py-3 rounded-lg text-base font-medium text-slate-700 hover:bg-brand-light hover:text-brand">Home</a>
-                <a href="#about" class="mobile-link block px-4 py-3 rounded-lg text-base font-medium text-slate-700 hover:bg-brand-light hover:text-brand">About Us</a>
-                <a href="#company" class="mobile-link block px-4 py-3 rounded-lg text-base font-medium text-slate-700 hover:bg-brand-light hover:text-brand">Our Company</a>
-                <a href="#products" class="mobile-link block px-4 py-3 rounded-lg text-base font-medium text-slate-700 hover:bg-brand-light hover:text-brand">Products</a>
+                <a href="#about" class="mobile-link block px-4 py-3 rounded-lg text-base font-medium text-slate-700 hover:bg-brand-light hover:text-brand">About Skylong</a>
+                <a href="#products" class="mobile-link block px-4 py-3 rounded-lg text-base font-medium text-slate-700 hover:bg-brand-light hover:text-brand">Our Products</a>
+                <a href="#cloud-store" class="mobile-link block px-4 py-3 rounded-lg text-base font-medium text-slate-700 hover:bg-brand-light hover:text-brand">Skylong Cloud Store</a>
                 <a href="#contact" class="mobile-link block px-4 py-3 rounded-lg text-base font-medium text-white bg-brand text-center mt-2">Contact Us</a>
             </div>
         </div>
     </header>
 
     <!-- ==========================================
-         2. HERO SECTION
+         HERO BANNER
     =========================================== -->
-    <section id="home" class="relative hero-gradient pt-32 pb-24 lg:pt-44 lg:pb-36 overflow-hidden">
+    <section id="home" class="relative hero-gradient pt-32 pb-24 lg:pt-44 lg:pb-32 overflow-hidden">
         <div class="absolute inset-0 hero-pattern opacity-60"></div>
-        <!-- Decorative glow orbs -->
         <div class="absolute -top-24 -right-24 w-96 h-96 bg-blue-400/20 rounded-full blur-3xl pointer-events-none"></div>
         <div class="absolute bottom-0 -left-24 w-80 h-80 bg-indigo-500/20 rounded-full blur-3xl pointer-events-none"></div>
 
@@ -144,52 +145,51 @@
             </h1>
 
             <p class="mt-6 text-lg sm:text-xl text-blue-100/90 max-w-2xl mx-auto leading-relaxed font-light">
-                From everyday essentials to niche products—if you can think of it, we can source it. Skylong delivers unmatched product sourcing, strict quality control, and dedicated end-to-end service for businesses across Africa.
+                From everyday essentials to niche products—if you can think of it, we can provide it. Skylong delivers unmatched product sourcing, strict quality control, and dedicated end-to-end service for businesses across Africa.
             </p>
 
             <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
-                <a href="#products" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-white text-brand-deep font-semibold text-base shadow-lg hover:bg-blue-50 hover:shadow-xl transition-all duration-200 flex items-center justify-center gap-2">
-                    Explore Products
+                <a href="#cloud-store" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-white text-brand-deep font-semibold text-base shadow-lg hover:bg-blue-50 hover:shadow-xl transition-all duration-200 flex items-center justify-center gap-2">
+                    Visit Cloud Store
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path>
                     </svg>
                 </a>
-                <a href="#contact" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-white/10 text-white border border-white/30 font-semibold text-base hover:bg-white/20 backdrop-blur-sm transition-all duration-200">
-                    Get in Touch
+                <a href="#products" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-white/10 text-white border border-white/30 font-semibold text-base hover:bg-white/20 backdrop-blur-sm transition-all duration-200">
+                    Explore Our Products
                 </a>
             </div>
         </div>
     </section>
 
     <!-- ==========================================
-         3. ABOUT US (COMPANY HISTORY & STATS)
+         SECTION 1: ABOUT SKYLONG
     =========================================== -->
     <section id="about" class="py-20 lg:py-28 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
                 
-                <!-- Left Side: Editable Company History Text -->
+                <!-- Left Side: Company Profile Text -->
                 <div>
-                    <span class="text-brand font-semibold text-sm uppercase tracking-wider">About Us</span>
+                    <span class="text-brand font-semibold text-sm uppercase tracking-wider">Section 1 &bull; About Skylong</span>
                     <h2 class="mt-2 font-serif font-bold text-3xl sm:text-4xl text-brand-deep leading-tight">
                         Our Story &amp; Commitment to Africa
                     </h2>
 
-                    <!-- CLEAR EDITABLE AREA FOR THE USER -->
                     <div class="mt-6 p-6 rounded-xl bg-slate-50 border border-dashed border-slate-300 space-y-4 text-slate-600 leading-relaxed">
-                        <p class="text-xs font-semibold uppercase tracking-wider text-brand bg-brand-light inline-block px-2.5 py-1 rounded">
-                            Editable Company History Area
-                        </p>
                         <p>
                             Founded in Guangzhou, China, <strong>Skylong</strong> is dedicated to serving the entire African market. Our philosophy is simple: <em>if you can think of it, we can provide it to you.</em> We connect African buyers with reliable manufacturing partners across China, prioritizing product quality and exceptional service above all.
                         </p>
                         <p>
-                            We are a one-stop enterprise integrating full-process trade services. From order placement and production monitoring to container loading, sea freight coordination, and final pickup, our team follows up on every single step. By seamlessly coordinating with trusted logistics partners, we ensure your goods arrive safely and on time. Furthermore, we act as the perfect sourcing partner for clients traveling long distances to China, providing top-tier, end-to-end purchasing services tailored to your exact needs.
+                            We are a one-stop enterprise integrating full-process trade services. From order placement and production monitoring to container loading, sea freight coordination, and final pickup, our team follows up on every single step. By seamlessly coordinating with trusted logistics partners, we ensure your goods arrive safely and on time.
+                        </p>
+                        <p>
+                            Our core product range covers four major categories: <strong>Daily Necessities</strong>, <strong>Food &amp; Condiments</strong>, <strong>Stationery &amp; Educational Supplies</strong>, and <strong>Maternal &amp; Infant Products</strong>—providing a complete one-stop sourcing solution for African buyers.
                         </p>
                     </div>
                 </div>
 
-                <!-- Right Side: Company Photo Placeholder -->
+                <!-- Right Side: Company Photo Placeholder + Verified Quality Badge -->
                 <div class="relative group">
                     <div class="rounded-2xl overflow-hidden shadow-xl border border-slate-100 bg-slate-100">
                         <img 
@@ -199,7 +199,7 @@
                             onerror="this.src='https://placehold.co/800x600/e2e8f0/1e3a8a?text=Skylong+Office'"
                         >
                     </div>
-                    <!-- Floating Badge -->
+                    <!-- Floating Verified Quality Badge -->
                     <div class="hidden sm:flex items-center gap-3 absolute -bottom-6 -left-6 bg-white p-4 rounded-xl shadow-lg border border-slate-100">
                         <div class="w-12 h-12 rounded-lg bg-brand-light text-brand flex items-center justify-center">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -214,7 +214,7 @@
                 </div>
             </div>
 
-            <!-- Bottom: Three Statistics -->
+            <!-- Key Statistics -->
             <div class="mt-20 grid grid-cols-1 md:grid-cols-3 gap-6">
                 <div class="p-8 rounded-2xl bg-slate-50 border border-slate-100 text-center hover:shadow-md transition-shadow">
                     <div class="font-serif font-bold text-4xl sm:text-5xl text-brand">10+</div>
@@ -236,155 +236,211 @@
     </section>
 
     <!-- ==========================================
-         4. COMPANY APPEARANCE (3-PHOTO GRID)
+         SECTION 2: OUR PRODUCTS
     =========================================== -->
-    <section id="company" class="py-20 lg:py-28 bg-slate-50">
+    <section id="products" class="py-20 lg:py-28 bg-slate-50 border-t border-slate-200/70">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-14">
-                <span class="text-brand font-semibold text-sm uppercase tracking-wider">Our Company</span>
+                <span class="text-brand font-semibold text-sm uppercase tracking-wider">Section 2 &bull; Our Products</span>
                 <h2 class="mt-2 font-serif font-bold text-3xl sm:text-4xl text-brand-deep">
-                    Company Appearance
+                    Four Major Product Categories
                 </h2>
                 <p class="mt-4 text-slate-600">
-                    Take a closer look at our office and showroom facilities in Guangzhou. Replace these placeholders with your actual photos anytime.
+                    Click any category card below to explore the specific products we supply. Every item includes clearly marked placeholders for your real photos and descriptions.
                 </p>
             </div>
 
-            <!-- 3-Column Grid (Office Exterior, Office Interior, Warehouse/Showroom) -->
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Photo 1: Office Exterior -->
-                <div class="group bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 hover:shadow-lg transition-all">
-                    <div class="overflow-hidden aspect-[4/3] bg-slate-200">
-                        <img src="https://placehold.co/600x450/dbeafe/1e3a8a?text=Office+Exterior" alt="Office Exterior" class="w-full h-full object-cover img-zoom">
-                    </div>
-                    <div class="p-5 text-center">
-                        <h3 class="font-semibold text-brand-deep text-lg">Office Exterior</h3>
-                        <p class="text-sm text-slate-500 mt-1">Tianxiu Building, Guangzhou</p>
-                    </div>
-                </div>
-
-                <!-- Photo 2: Office Interior -->
-                <div class="group bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 hover:shadow-lg transition-all">
-                    <div class="overflow-hidden aspect-[4/3] bg-slate-200">
-                        <img src="https://placehold.co/600x450/e0e7ff/1e3a8a?text=Office+Interior" alt="Office Interior" class="w-full h-full object-cover img-zoom">
-                    </div>
-                    <div class="p-5 text-center">
-                        <h3 class="font-semibold text-brand-deep text-lg">Office Interior</h3>
-                        <p class="text-sm text-slate-500 mt-1">Modern workspace &amp; meeting rooms</p>
-                    </div>
-                </div>
-
-                <!-- Photo 3: Warehouse / Showroom -->
-                <div class="group bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 hover:shadow-lg transition-all">
-                    <div class="overflow-hidden aspect-[4/3] bg-slate-200">
-                        <img src="https://placehold.co/600x450/cbd5e1/0f172a?text=Warehouse+%2F+Showroom" alt="Warehouse and Showroom" class="w-full h-full object-cover img-zoom">
-                    </div>
-                    <div class="p-5 text-center">
-                        <h3 class="font-semibold text-brand-deep text-lg">Warehouse / Showroom</h3>
-                        <p class="text-sm text-slate-500 mt-1">Product display &amp; quality inspection</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==========================================
-         5. PRODUCTS (4 PRODUCT CARDS)
-    =========================================== -->
-    <section id="products" class="py-20 lg:py-28 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-2xl mx-auto mb-14">
-                <span class="text-brand font-semibold text-sm uppercase tracking-wider">Our Products</span>
-                <h2 class="mt-2 font-serif font-bold text-3xl sm:text-4xl text-brand-deep">
-                    Featured Product Categories
-                </h2>
-                <p class="mt-4 text-slate-600">
-                    Explore our core export lines. Click "Inquire Now" on any product to send a quick inquiry directly via WhatsApp or our contact form.
-                </p>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- VIEW A: 4 Main Category Cards -->
+            <div id="category-overview" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
                 
-                <!-- Product Card 1 -->
-                <div class="group flex flex-col bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
-                    <div class="overflow-hidden aspect-square bg-slate-100">
-                        <img src="https://placehold.co/600x600/f1f5f9/1a56db?text=Product+1+Image" alt="Product Name One" class="w-full h-full object-cover img-zoom">
+                <!-- Category 1 -->
+                <button type="button" onclick="openCategoryView('daily')" class="group text-left bg-white rounded-2xl border border-slate-200 p-6 shadow-sm hover:border-brand hover:shadow-xl transition-all duration-300 flex flex-col h-full">
+                    <div class="w-14 h-14 rounded-xl bg-blue-50 text-brand flex items-center justify-center mb-5 group-hover:bg-brand group-hover:text-white transition-colors">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path>
+                        </svg>
                     </div>
-                    <div class="p-6 flex flex-col flex-grow">
-                        <h3 class="font-serif font-bold text-xl text-brand-deep">Product Category 1</h3>
-                        <p class="mt-2 text-sm text-slate-600 leading-relaxed flex-grow">
-                            High-quality export grade solution with customizable specifications and competitive wholesale pricing.
-                        </p>
-                        <button onclick="inquireProduct('Product Category 1')" class="mt-6 w-full py-3 rounded-xl bg-brand-light text-brand font-semibold text-sm hover:bg-brand hover:text-white transition-colors duration-200">
-                            Inquire Now
-                        </button>
+                    <span class="text-xs font-semibold uppercase tracking-wider text-brand">Category 1</span>
+                    <h3 class="mt-1 font-serif font-bold text-xl text-brand-deep">Daily Necessities</h3>
+                    <p class="mt-2 text-sm text-slate-500 flex-grow">Tissue paper, wet wipes, toothpaste, toothbrush, body wash, bar soap, dishwashing liquid, body lotion.</p>
+                    <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-brand group-hover:translate-x-1 transition-transform">
+                        View 8 Products &rarr;
+                    </span>
+                </button>
+
+                <!-- Category 2 -->
+                <button type="button" onclick="openCategoryView('food')" class="group text-left bg-white rounded-2xl border border-slate-200 p-6 shadow-sm hover:border-amber-500 hover:shadow-xl transition-all duration-300 flex flex-col h-full">
+                    <div class="w-14 h-14 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center mb-5 group-hover:bg-amber-500 group-hover:text-white transition-colors">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 15.546c-.523 0-1.046.151-1.5.454a2.704 2.704 0 01-3 0 2.704 2.704 0 00-3 0 2.704 2.704 0 01-3 0 2.704 2.704 0 00-3 0 2.704 2.704 0 01-3 0 2.701 2.701 0 00-1.5-.454M9 6v2m3-2v2m3-2v2M9 3h.01M12 3h.01M15 3h.01M21 21v-7a2 2 0 00-2-2H5a2 2 0 00-2 2v7h18zm-3-9v-2a2 2 0 00-2-2H8a2 2 0 00-2 2v2h12z"></path>
+                        </svg>
+                    </div>
+                    <span class="text-xs font-semibold uppercase tracking-wider text-amber-600">Category 2</span>
+                    <h3 class="mt-1 font-serif font-bold text-xl text-brand-deep">Food &amp; Condiments</h3>
+                    <p class="mt-2 text-sm text-slate-500 flex-grow">Ginger, garlic, candies, chili powder, and seasonings / condiments.</p>
+                    <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-amber-600 group-hover:translate-x-1 transition-transform">
+                        View 5 Products &rarr;
+                    </span>
+                </button>
+
+                <!-- Category 3 -->
+                <button type="button" onclick="openCategoryView('stationery')" class="group text-left bg-white rounded-2xl border border-slate-200 p-6 shadow-sm hover:border-indigo-500 hover:shadow-xl transition-all duration-300 flex flex-col h-full">
+                    <div class="w-14 h-14 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center mb-5 group-hover:bg-indigo-600 group-hover:text-white transition-colors">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                        </svg>
+                    </div>
+                    <span class="text-xs font-semibold uppercase tracking-wider text-indigo-600">Category 3</span>
+                    <h3 class="mt-1 font-serif font-bold text-xl text-brand-deep">Stationery &amp; Educational Supplies</h3>
+                    <p class="mt-2 text-sm text-slate-500 flex-grow">Notebooks, pens, pencil cases, and basic chemistry experiment kits / tools.</p>
+                    <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-indigo-600 group-hover:translate-x-1 transition-transform">
+                        View 4 Products &rarr;
+                    </span>
+                </button>
+
+                <!-- Category 4 -->
+                <button type="button" onclick="openCategoryView('maternal')" class="group text-left bg-white rounded-2xl border border-slate-200 p-6 shadow-sm hover:border-emerald-500 hover:shadow-xl transition-all duration-300 flex flex-col h-full">
+                    <div class="w-14 h-14 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-5 group-hover:bg-emerald-600 group-hover:text-white transition-colors">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                        </svg>
+                    </div>
+                    <span class="text-xs font-semibold uppercase tracking-wider text-emerald-600">Category 4</span>
+                    <h3 class="mt-1 font-serif font-bold text-xl text-brand-deep">Maternal &amp; Infant Products</h3>
+                    <p class="mt-2 text-sm text-slate-500 flex-grow">Diapers, sanitary pads, pacifiers, baby bottles, and children's toys.</p>
+                    <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-600 group-hover:translate-x-1 transition-transform">
+                        View 5 Products &rarr;
+                    </span>
+                </button>
+            </div>
+
+            <!-- VIEW B: Dynamic Product Detail Panel -->
+            <div id="category-detail-view" class="hidden">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 mb-8 border-b border-slate-200">
+                    <button type="button" onclick="backToCategories()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 font-semibold text-sm transition-colors w-fit shadow-sm">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
+                        </svg>
+                        Back to Categories
+                    </button>
+
+                    <!-- Quick Switch Tabs -->
+                    <div class="flex flex-wrap gap-2">
+                        <button type="button" data-tab="daily" onclick="openCategoryView('daily')" class="detail-tab px-4 py-2 rounded-lg text-sm font-medium transition-colors border border-slate-200">Daily Necessities</button>
+                        <button type="button" data-tab="food" onclick="openCategoryView('food')" class="detail-tab px-4 py-2 rounded-lg text-sm font-medium transition-colors border border-slate-200">Food &amp; Condiments</button>
+                        <button type="button" data-tab="stationery" onclick="openCategoryView('stationery')" class="detail-tab px-4 py-2 rounded-lg text-sm font-medium transition-colors border border-slate-200">Stationery</button>
+                        <button type="button" data-tab="maternal" onclick="openCategoryView('maternal')" class="detail-tab px-4 py-2 rounded-lg text-sm font-medium transition-colors border border-slate-200">Maternal &amp; Infant</button>
                     </div>
                 </div>
 
-                <!-- Product Card 2 -->
-                <div class="group flex flex-col bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
-                    <div class="overflow-hidden aspect-square bg-slate-100">
-                        <img src="https://placehold.co/600x600/e2e8f0/1a56db?text=Product+2+Image" alt="Product Name Two" class="w-full h-full object-cover img-zoom">
-                    </div>
-                    <div class="p-6 flex flex-col flex-grow">
-                        <h3 class="font-serif font-bold text-xl text-brand-deep">Product Category 2</h3>
-                        <p class="mt-2 text-sm text-slate-600 leading-relaxed flex-grow">
-                            Engineered for durability and global compliance. OEM &amp; ODM packaging options available upon request.
-                        </p>
-                        <button onclick="inquireProduct('Product Category 2')" class="mt-6 w-full py-3 rounded-xl bg-brand-light text-brand font-semibold text-sm hover:bg-brand hover:text-white transition-colors duration-200">
-                            Inquire Now
-                        </button>
-                    </div>
+                <div class="mb-8">
+                    <h3 id="detail-category-title" class="font-serif font-bold text-2xl sm:text-3xl text-brand-deep"></h3>
+                    <p id="detail-category-subtitle" class="mt-2 text-slate-600 text-sm sm:text-base"></p>
                 </div>
 
-                <!-- Product Card 3 -->
-                <div class="group flex flex-col bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
-                    <div class="overflow-hidden aspect-square bg-slate-100">
-                        <img src="https://placehold.co/600x600/dbeafe/1e3a8a?text=Product+3+Image" alt="Product Name Three" class="w-full h-full object-cover img-zoom">
-                    </div>
-                    <div class="p-6 flex flex-col flex-grow">
-                        <h3 class="font-serif font-bold text-xl text-brand-deep">Product Category 3</h3>
-                        <p class="mt-2 text-sm text-slate-600 leading-relaxed flex-grow">
-                            Fast-moving wholesale goods rigorously inspected before shipment to guarantee consistent quality.
-                        </p>
-                        <button onclick="inquireProduct('Product Category 3')" class="mt-6 w-full py-3 rounded-xl bg-brand-light text-brand font-semibold text-sm hover:bg-brand hover:text-white transition-colors duration-200">
-                            Inquire Now
-                        </button>
-                    </div>
+                <div id="detail-products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Dynamic cards inserted by JS -->
                 </div>
-
-                <!-- Product Card 4 -->
-                <div class="group flex flex-col bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
-                    <div class="overflow-hidden aspect-square bg-slate-100">
-                        <img src="https://placehold.co/600x600/eff6ff/1d4ed8?text=Product+4+Image" alt="Product Name Four" class="w-full h-full object-cover img-zoom">
-                    </div>
-                    <div class="p-6 flex flex-col flex-grow">
-                        <h3 class="font-serif font-bold text-xl text-brand-deep">Product Category 4</h3>
-                        <p class="mt-2 text-sm text-slate-600 leading-relaxed flex-grow">
-                            Tailored sourcing solutions for specialized orders with flexible MOQ and reliable worldwide freight.
-                        </p>
-                        <button onclick="inquireProduct('Product Category 4')" class="mt-6 w-full py-3 rounded-xl bg-brand-light text-brand font-semibold text-sm hover:bg-brand hover:text-white transition-colors duration-200">
-                            Inquire Now
-                        </button>
-                    </div>
-                </div>
-
             </div>
         </div>
     </section>
 
     <!-- ==========================================
-         6. CONTACT SECTION
+         SECTION 3: SKYLONG CLOUD STORE (B2B WHOLESALE)
     =========================================== -->
-    <section id="contact" class="py-20 lg:py-28 bg-slate-50">
+    <section id="cloud-store" class="py-20 lg:py-28 bg-white border-t border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Header -->
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-brand font-semibold text-sm uppercase tracking-wider">Section 3 &bull; Skylong Cloud Store</span>
+                <h2 class="mt-2 font-serif font-bold text-3xl sm:text-4xl text-brand-deep">
+                    Online B2B Wholesale Ordering
+                </h2>
+                <p class="mt-4 text-slate-600">
+                    Browse our wholesale catalog, check unit prices, select your quantities, and submit an order request directly to our team.
+                </p>
+            </div>
+
+            <!-- CRITICAL WHOLESALE MOQ BANNER -->
+            <div class="mb-12 p-5 rounded-2xl bg-amber-50 border border-amber-200 flex flex-col sm:flex-row items-start sm:items-center gap-4 shadow-sm">
+                <div class="w-12 h-12 rounded-xl bg-amber-500 text-white flex items-center justify-center shrink-0">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path>
+                    </svg>
+                </div>
+                <div>
+                    <h3 class="font-bold text-amber-900 text-base">Wholesale Platform Policy — Minimum Order Quantity (MOQ): 50 Pieces Per Item</h3>
+                    <p class="text-sm text-amber-800 mt-0.5">
+                        Skylong Cloud Store is a B2B wholesale ordering platform. Every product requires a minimum purchase of <strong>50 pieces</strong> per item. Quantities below 50 cannot be added to the order.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Store Grid + Order Cart Summary Sidebar -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                
+                <!-- Left: Product Catalog Grid (8 cols) -->
+                <div id="store-products-grid" class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Right: Order Summary / Cart Panel (4 cols) -->
+                <aside class="lg:col-span-4 bg-slate-50 rounded-2xl border border-slate-200 p-6 lg:sticky lg:top-24 shadow-sm">
+                    <div class="flex items-center justify-between pb-4 border-b border-slate-200">
+                        <h3 class="font-serif font-bold text-xl text-brand-deep flex items-center gap-2">
+                            <svg class="w-5 h-5 text-brand" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                            </svg>
+                            Order Summary
+                        </h3>
+                        <span id="cart-item-count" class="px-2.5 py-0.5 rounded-full bg-brand-light text-brand text-xs font-bold">0 items</span>
+                    </div>
+
+                    <!-- Cart Items List -->
+                    <div id="cart-items-container" class="py-5 space-y-3 max-h-72 overflow-y-auto">
+                        <p class="text-sm text-slate-400 text-center py-6">Your wholesale order is empty.<br>Add items (MOQ 50 pcs each) to begin.</p>
+                    </div>
+
+                    <!-- Cart Totals -->
+                    <div class="pt-4 border-t border-slate-200 space-y-2">
+                        <div class="flex justify-between text-sm text-slate-600">
+                            <span>Total Units:</span>
+                            <span id="cart-total-units" class="font-semibold text-brand-deep">0 pcs</span>
+                        </div>
+                        <div class="flex justify-between text-base font-bold text-brand-deep">
+                            <span>Estimated Total:</span>
+                            <span id="cart-total-price" class="text-brand">$0.00</span>
+                        </div>
+                    </div>
+
+                    <!-- Submit Order Request Button -->
+                    <button type="button" onclick="submitStoreOrder()" class="mt-6 w-full py-3.5 rounded-xl bg-brand text-white font-semibold text-sm shadow-md hover:bg-brand-hover transition-all flex items-center justify-center gap-2">
+                        Submit Order Request
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                        </svg>
+                    </button>
+
+                    <!-- Inline Order Status Toast -->
+                    <div id="store-toast" class="hidden mt-3 p-3 rounded-lg text-xs font-medium bg-emerald-50 border border-emerald-200 text-emerald-800"></div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 4: CONTACT US
+    =========================================== -->
+    <section id="contact" class="py-20 lg:py-28 bg-slate-50 border-t border-slate-200/70">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-14">
-                <span class="text-brand font-semibold text-sm uppercase tracking-wider">Contact Us</span>
+                <span class="text-brand font-semibold text-sm uppercase tracking-wider">Section 4 &bull; Contact Us</span>
                 <h2 class="mt-2 font-serif font-bold text-3xl sm:text-4xl text-brand-deep">
                     Get in Touch With Skylong
                 </h2>
                 <p class="mt-4 text-slate-600">
-                    Ready to start a business inquiry or request a quotation? Reach out directly or fill out the form to message us on WhatsApp.
+                    Have a sourcing request, wholesale order, or general question? Contact us directly or send a message below.
                 </p>
             </div>
 
@@ -393,7 +449,6 @@
                 <!-- Left Side: Contact Info Cards -->
                 <div class="lg:col-span-5 space-y-4">
                     
-                    <!-- Phone Card -->
                     <a href="tel:+8613924018969" class="flex items-start gap-4 p-6 bg-white rounded-2xl border border-slate-200 shadow-sm hover:border-brand hover:shadow-md transition-all">
                         <div class="w-12 h-12 rounded-xl bg-brand-light text-brand flex items-center justify-center shrink-0">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -406,7 +461,6 @@
                         </div>
                     </a>
 
-                    <!-- WhatsApp Card -->
                     <a href="https://wa.me/8613924018969" target="_blank" rel="noopener noreferrer" class="flex items-start gap-4 p-6 bg-white rounded-2xl border border-slate-200 shadow-sm hover:border-emerald-500 hover:shadow-md transition-all">
                         <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
                             <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
@@ -420,7 +474,6 @@
                         </div>
                     </a>
 
-                    <!-- Email Card -->
                     <a href="mailto:1677366037@qq.com" class="flex items-start gap-4 p-6 bg-white rounded-2xl border border-slate-200 shadow-sm hover:border-brand hover:shadow-md transition-all">
                         <div class="w-12 h-12 rounded-xl bg-brand-light text-brand flex items-center justify-center shrink-0">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -433,7 +486,6 @@
                         </div>
                     </a>
 
-                    <!-- Address Card -->
                     <div class="flex items-start gap-4 p-6 bg-white rounded-2xl border border-slate-200 shadow-sm">
                         <div class="w-12 h-12 rounded-xl bg-brand-light text-brand flex items-center justify-center shrink-0">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -450,7 +502,7 @@
                     </div>
                 </div>
 
-                <!-- Right Side: WhatsApp Contact Form -->
+                <!-- Right Side: Contact Form -->
                 <div class="lg:col-span-7 bg-white p-8 sm:p-10 rounded-2xl border border-slate-200 shadow-sm">
                     <h3 class="font-serif font-bold text-2xl text-brand-deep mb-2">Send Us a Message</h3>
                     <p class="text-sm text-slate-500 mb-6">Submitting this form will open WhatsApp with your pre-filled inquiry message.</p>
@@ -468,13 +520,13 @@
                         </div>
 
                         <div>
-                            <label for="subject" class="block text-sm font-medium text-slate-700 mb-1.5">Subject *</label>
-                            <input type="text" id="subject" required placeholder="Product Inquiry / Wholesale Quotation" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brand focus:ring-2 focus:ring-brand/20 outline-none transition-all">
+                            <label for="country" class="block text-sm font-medium text-slate-700 mb-1.5">Country / Region *</label>
+                            <input type="text" id="country" required placeholder="e.g., Nigeria, Kenya, Ghana, South Africa" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brand focus:ring-2 focus:ring-brand/20 outline-none transition-all">
                         </div>
 
                         <div>
-                            <label for="message" class="block text-sm font-medium text-slate-700 mb-1.5">Message *</label>
-                            <textarea id="message" rows="4" required placeholder="Please tell us the products, quantities, and destination port you are interested in..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brand focus:ring-2 focus:ring-brand/20 outline-none transition-all resize-y"></textarea>
+                            <label for="message" class="block text-sm font-medium text-slate-700 mb-1.5">Message / Order Details *</label>
+                            <textarea id="message" rows="4" required placeholder="Tell us what products, quantities, or sourcing services you need..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brand focus:ring-2 focus:ring-brand/20 outline-none transition-all resize-y"></textarea>
                         </div>
 
                         <button type="submit" class="w-full py-4 rounded-xl bg-brand text-white font-semibold text-base shadow-md hover:bg-brand-hover hover:shadow-lg transition-all flex items-center justify-center gap-2">
@@ -485,7 +537,6 @@
                         </button>
                     </form>
 
-                    <!-- Inline Status Feedback Box -->
                     <div id="form-feedback" class="hidden mt-4 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm">
                         Opening WhatsApp with your message... If it doesn't open automatically, please click <a id="whatsapp-fallback-link" href="#" target="_blank" class="font-bold underline">here</a>.
                     </div>
@@ -495,13 +546,12 @@
     </section>
 
     <!-- ==========================================
-         7. FOOTER
+         FOOTER
     =========================================== -->
     <footer class="bg-brand-deep text-slate-300 pt-16 pb-10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-12 border-b border-slate-800">
                 
-                <!-- Brand & Short Intro -->
                 <div>
                     <a href="#home" class="flex items-center gap-2.5 mb-4">
                         <div class="w-9 h-9 rounded-lg bg-brand flex items-center justify-center text-white">
@@ -512,23 +562,21 @@
                         <span class="font-serif font-bold text-2xl text-white">Skylong</span>
                     </a>
                     <p class="text-sm text-slate-400 leading-relaxed max-w-sm">
-                        Professional foreign trade company based in Guangzhou, China, proudly serving all 54 African countries with reliable sourcing and end-to-end trade coordination.
+                        Professional foreign trade company based in Guangzhou, China, proudly serving all 54 African countries with reliable sourcing and B2B wholesale solutions.
                     </p>
                 </div>
 
-                <!-- Quick Links -->
                 <div>
                     <h4 class="text-white font-semibold text-base mb-4">Quick Links</h4>
                     <ul class="space-y-2.5 text-sm">
                         <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
-                        <li><a href="#about" class="hover:text-white transition-colors">About Us</a></li>
-                        <li><a href="#company" class="hover:text-white transition-colors">Our Company</a></li>
-                        <li><a href="#products" class="hover:text-white transition-colors">Products</a></li>
+                        <li><a href="#about" class="hover:text-white transition-colors">About Skylong</a></li>
+                        <li><a href="#products" class="hover:text-white transition-colors">Our Products</a></li>
+                        <li><a href="#cloud-store" class="hover:text-white transition-colors">Skylong Cloud Store</a></li>
                         <li><a href="#contact" class="hover:text-white transition-colors">Contact Us</a></li>
                     </ul>
                 </div>
 
-                <!-- Contact Details -->
                 <div>
                     <h4 class="text-white font-semibold text-base mb-4">Contact Info</h4>
                     <ul class="space-y-2.5 text-sm text-slate-400">
@@ -546,10 +594,10 @@
     </footer>
 
     <!-- ==========================================
-         JAVASCRIPT (main.js)
+         JAVASCRIPT
     =========================================== -->
     <script>
-        // Set current year in footer
+        // Set current year
         document.getElementById('current-year').textContent = new Date().getFullYear();
 
         // Mobile Navigation Toggle
@@ -561,51 +609,281 @@
 
         function toggleMobileMenu() {
             const isHidden = mobileMenu.classList.contains('hidden');
-            if (isHidden) {
-                mobileMenu.classList.remove('hidden');
-                menuIconOpen.classList.add('hidden');
-                menuIconClose.classList.remove('hidden');
-            } else {
-                mobileMenu.classList.add('hidden');
-                menuIconOpen.classList.remove('hidden');
-                menuIconClose.classList.add('hidden');
-            }
+            mobileMenu.classList.toggle('hidden', !isHidden);
+            menuIconOpen.classList.toggle('hidden', isHidden);
+            menuIconClose.classList.toggle('hidden', !isHidden);
         }
 
         mobileMenuBtn.addEventListener('click', toggleMobileMenu);
-
-        // Close mobile menu when clicking a link
         mobileLinks.forEach(link => {
             link.addEventListener('click', () => {
-                if (!mobileMenu.classList.contains('hidden')) {
-                    toggleMobileMenu();
-                }
+                if (!mobileMenu.classList.contains('hidden')) toggleMobileMenu();
             });
         });
 
-        // Navbar scroll shadow effect
+        // Navbar scroll shadow
         const navbar = document.getElementById('navbar');
         window.addEventListener('scroll', () => {
-            if (window.scrollY > 20) {
-                navbar.classList.add('nav-scrolled');
-            } else {
-                navbar.classList.remove('nav-scrolled');
-            }
+            navbar.classList.toggle('nav-scrolled', window.scrollY > 20);
         });
 
-        // Product "Inquire Now" button helper: pre-fills the contact form & scrolls smoothly
+        // ==========================================
+        // SECTION 2: PRODUCT CATEGORIES LOGIC
+        // ==========================================
+        const productCatalog = {
+            daily: {
+                title: 'Daily Necessities',
+                subtitle: 'Everyday household essentials available for bulk sourcing and custom packaging.',
+                items: [
+                    { name: 'Yunda Tissue Paper (Yunda纸巾)', image: './images/daily-1.jpg', simple: true },
+                    { name: 'Magic Baby Wet Wipes (Magic baby湿纸巾)', image: './images/daily-2.jpg', simple: true },
+                    { name: 'Skylong Toothbrush Series (Skylong 牙刷总类别)', image: './images/daily-3.jpg', simple: true },
+                    { name: 'Special Doctor Toothpaste - Mint Flavor (Special doctor牙膏 薄荷味)', image: './images/daily-4.jpg', simple: true },
+                    { name: 'Special Doctor Toothpaste - Charcoal Flavor (special doctor牙膏-木炭味道)', image: './images/daily-5.jpg', simple: true },
+                    { name: 'Triple Action Toothpaste - Aloe Vera Flavor (Triple Action牙膏，芦荟味)', image: './images/daily-6.jpg', simple: true },
+                    { name: 'Skylong Perfume Soap (Skylong 香水香皂)', image: './images/daily-7.jpg', simple: true },
+                    { name: 'Medicated Soap (药皂)', image: './images/daily-8.jpg', simple: true }
+                ]
+            },
+            food: {
+                title: 'Food & Condiments',
+                subtitle: 'Quality agricultural produce, confectionery, and seasonings ready for export.',
+                items: ['Ginger', 'Garlic', 'Candies', 'Chili Powder', 'Seasonings / Condiments']
+            },
+            stationery: {
+                title: 'Stationery & Educational Supplies',
+                subtitle: 'Reliable school, office, and laboratory essentials for educational institutions and retailers.',
+                items: ['Notebooks', 'Pens', 'Pencil Cases', 'Basic Chemistry Experiment Tools/Kits']
+            },
+            maternal: {
+                title: 'Maternal & Infant Products',
+                subtitle: 'Safe, comfortable, and trusted maternity, baby care, and children’s products.',
+                items: ['Diapers', 'Sanitary Pads', 'Pacifiers', 'Baby Bottles', "Children's Toys"]
+            }
+        };
+
+        function openCategoryView(categoryKey) {
+            const category = productCatalog[categoryKey];
+            if (!category) return;
+
+            document.getElementById('category-overview').classList.add('hidden');
+            document.getElementById('category-detail-view').classList.remove('hidden');
+
+            document.getElementById('detail-category-title').textContent = category.title;
+            document.getElementById('detail-category-subtitle').textContent = category.subtitle;
+
+            document.querySelectorAll('.detail-tab').forEach(tab => {
+                const isActive = tab.dataset.tab === categoryKey;
+                tab.classList.toggle('bg-brand', isActive);
+                tab.classList.toggle('text-white', isActive);
+                tab.classList.toggle('border-brand', isActive);
+                tab.classList.toggle('bg-white', !isActive);
+                tab.classList.toggle('text-slate-700', !isActive);
+                tab.classList.toggle('border-slate-200', !isActive);
+            });
+
+            const grid = document.getElementById('detail-products-grid');
+
+            // Apply 2 columns on mobile and 4 columns on desktop for Daily Necessities
+            if (categoryKey === 'daily') {
+                grid.className = 'grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6';
+            } else {
+                grid.className = 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6';
+            }
+
+            grid.innerHTML = category.items.map(item => {
+                // Simplified card (Image + Title only) for Category 1: Daily Necessities
+                if (typeof item === 'object' && item.simple) {
+                    const encodedName = encodeURIComponent(item.name);
+                    return `
+                        <div class="group flex flex-col bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300">
+                            <div class="aspect-square bg-slate-100 overflow-hidden">
+                                <img
+                                    src="${item.image}"
+                                    alt="${item.name}"
+                                    class="w-full h-full object-cover img-zoom"
+                                    onerror="this.onerror=null; this.src='https://placehold.co/500x500/f1f5f9/1a56db?text=${encodedName}';"
+                                >
+                            </div>
+                            <div class="p-4 text-center flex-grow flex items-center justify-center">
+                                <h4 class="font-serif font-bold text-sm sm:text-base text-brand-deep leading-snug">${item.name}</h4>
+                            </div>
+                        </div>
+                    `;
+                }
+
+                // Existing placeholder card for Food, Stationery, and Maternal & Infant
+                const productName = item;
+                const encodedName = encodeURIComponent(productName);
+                const safeProductName = productName.replace(/'/g, "\\'");
+                return `
+                    <div class="group flex flex-col bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300">
+                        <div class="relative aspect-square bg-slate-100 border-b border-dashed border-slate-300 flex flex-col items-center justify-center p-4 text-center">
+                            <img src="https://placehold.co/500x500/f1f5f9/1a56db?text=${encodedName}" alt="${productName}" class="absolute inset-0 w-full h-full object-cover opacity-20 group-hover:opacity-30 transition-opacity">
+                            <div class="relative z-10 flex flex-col items-center">
+                                <svg class="w-10 h-10 text-brand mb-2" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                                </svg>
+                                <span class="text-xs font-semibold text-brand-dark bg-white/90 px-2.5 py-1 rounded-md border border-slate-200">[Product Image Placeholder]</span>
+                            </div>
+                        </div>
+                        <div class="p-5 flex flex-col flex-grow">
+                            <h4 class="font-serif font-bold text-lg text-brand-deep">${productName}</h4>
+                            <p class="mt-2 text-xs text-slate-500 bg-slate-50 border border-dashed border-slate-200 rounded-lg p-3 leading-relaxed flex-grow">
+                                [Product Description Placeholder - replace with your own text]
+                            </p>
+                            <button type="button" onclick="inquireProduct('${safeProductName}')" class="mt-4 w-full py-2.5 rounded-xl bg-brand-light text-brand font-semibold text-sm hover:bg-brand hover:text-white transition-colors duration-200">
+                                Inquire Now
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            document.getElementById('products').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        function backToCategories() {
+            document.getElementById('category-detail-view').classList.add('hidden');
+            document.getElementById('category-overview').classList.remove('hidden');
+            document.getElementById('products').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
         function inquireProduct(productName) {
-            const subjectInput = document.getElementById('subject');
-            const messageInput = document.getElementById('message');
-            
-            subjectInput.value = `Inquiry about ${productName}`;
-            messageInput.value = `Hello Skylong Team, I am interested in ${productName}. Please share your latest catalog, MOQ, and quotation details.`;
-            
+            document.getElementById('message').value = `Hello Skylong Team, I am interested in ${productName}. Please share your latest catalog, MOQ, and quotation details.`;
             document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
             setTimeout(() => document.getElementById('name').focus(), 600);
         }
 
-        // WhatsApp Form Submission Handler
+        // ==========================================
+        // SECTION 3: SKYLONG CLOUD STORE (MOQ 50)
+        // ==========================================
+        const MOQ = 50;
+        const storeProducts = [
+            { id: 'cs-1', name: 'Soft Facial Tissue Paper (Box)', price: 0.85, tag: 'Daily Necessities' },
+            { id: 'cs-2', name: 'Antibacterial Bar Soap (Pack)', price: 1.20, tag: 'Daily Necessities' },
+            { id: 'cs-3', name: 'Spicy Chili Powder (Sealed Bag)', price: 2.40, tag: 'Food & Condiments' },
+            { id: 'cs-4', name: 'Student Exercise Notebooks', price: 0.65, tag: 'Stationery' },
+            { id: 'cs-5', name: 'Baby Comfort Diapers (Pack)', price: 4.50, tag: 'Maternal & Infant' },
+            { id: 'cs-6', name: 'BPA-Free Baby Feeding Bottle', price: 1.95, tag: 'Maternal & Infant' }
+        ];
+
+        const cart = {};
+
+        function renderStoreProducts() {
+            const grid = document.getElementById('store-products-grid');
+            grid.innerHTML = storeProducts.map(item => `
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+                    <div class="relative aspect-[4/3] bg-slate-100 border-b border-dashed border-slate-200 flex items-center justify-center">
+                        <img src="https://placehold.co/500x375/eff6ff/1a56db?text=${encodeURIComponent(item.name)}" alt="${item.name}" class="w-full h-full object-cover opacity-80">
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/90 text-[11px] font-semibold text-brand-deep shadow-sm">${item.tag}</span>
+                        <span class="absolute top-3 right-3 px-2.5 py-1 rounded-md bg-amber-500 text-[11px] font-bold text-white shadow-sm">MOQ: ${MOQ}</span>
+                    </div>
+                    <div class="p-5 flex flex-col flex-grow">
+                        <h4 class="font-serif font-bold text-lg text-brand-deep">${item.name}</h4>
+                        <p class="mt-1 text-xl font-bold text-brand">$${item.price.toFixed(2)} <span class="text-xs font-normal text-slate-500">/ piece</span></p>
+                        
+                        <div class="mt-4 flex items-center gap-2">
+                            <label for="qty-${item.id}" class="text-xs font-medium text-slate-600 shrink-0">Qty (min ${MOQ}):</label>
+                            <input type="number" id="qty-${item.id}" min="${MOQ}" value="${MOQ}" step="10" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm font-semibold text-brand-deep focus:border-brand focus:ring-2 focus:ring-brand/20 outline-none">
+                        </div>
+
+                        <button type="button" onclick="addToCart('${item.id}')" class="mt-4 w-full py-2.5 rounded-xl bg-brand-light text-brand font-semibold text-sm hover:bg-brand hover:text-white transition-colors">
+                            Add to Order
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function showStoreToast(msg, isError = false) {
+            const toast = document.getElementById('store-toast');
+            toast.textContent = msg;
+            toast.className = `mt-3 p-3 rounded-lg text-xs font-medium border ${isError ? 'bg-red-50 border-red-200 text-red-700' : 'bg-emerald-50 border-emerald-200 text-emerald-800'}`;
+            toast.classList.remove('hidden');
+            setTimeout(() => toast.classList.add('hidden'), 4000);
+        }
+
+        function addToCart(productId) {
+            const item = storeProducts.find(p => p.id === productId);
+            const qtyInput = document.getElementById(`qty-${productId}`);
+            const qty = parseInt(qtyInput.value, 10);
+
+            if (isNaN(qty) || qty < MOQ) {
+                qtyInput.value = MOQ;
+                showStoreToast(`Minimum Order Quantity is ${MOQ} pieces per item.`, true);
+                return;
+            }
+
+            if (cart[productId]) {
+                cart[productId].qty += qty;
+            } else {
+                cart[productId] = { ...item, qty };
+            }
+
+            renderCart();
+            showStoreToast(`Added ${qty} pcs of "${item.name}" to your order.`);
+        }
+
+        function removeFromCart(productId) {
+            delete cart[productId];
+            renderCart();
+        }
+
+        function renderCart() {
+            const container = document.getElementById('cart-items-container');
+            const items = Object.values(cart);
+
+            document.getElementById('cart-item-count').textContent = `${items.length} item${items.length === 1 ? '' : 's'}`;
+
+            if (items.length === 0) {
+                container.innerHTML = `<p class="text-sm text-slate-400 text-center py-6">Your wholesale order is empty.<br>Add items (MOQ 50 pcs each) to begin.</p>`;
+                document.getElementById('cart-total-units').textContent = '0 pcs';
+                document.getElementById('cart-total-price').textContent = '$0.00';
+                return;
+            }
+
+            let totalUnits = 0;
+            let totalPrice = 0;
+
+            container.innerHTML = items.map(item => {
+                const subtotal = item.price * item.qty;
+                totalUnits += item.qty;
+                totalPrice += subtotal;
+                return `
+                    <div class="p-3 bg-white rounded-xl border border-slate-200 flex items-start justify-between gap-3">
+                        <div>
+                            <p class="text-sm font-semibold text-brand-deep leading-snug">${item.name}</p>
+                            <p class="text-xs text-slate-500 mt-0.5">${item.qty} pcs &times; $${item.price.toFixed(2)} = <strong class="text-brand">$${subtotal.toFixed(2)}</strong></p>
+                        </div>
+                        <button type="button" onclick="removeFromCart('${item.id}')" class="text-slate-400 hover:text-red-500 text-xs font-bold p-1" title="Remove">✕</button>
+                    </div>
+                `;
+            }).join('');
+
+            document.getElementById('cart-total-units').textContent = `${totalUnits.toLocaleString()} pcs`;
+            document.getElementById('cart-total-price').textContent = `$${totalPrice.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+        }
+
+        function submitStoreOrder() {
+            const items = Object.values(cart);
+            if (items.length === 0) {
+                showStoreToast('Please add at least one product (MOQ 50 pcs) to your order first.', true);
+                return;
+            }
+
+            const lines = items.map(i => `- ${i.name}: ${i.qty} pcs ($${(i.price * i.qty).toFixed(2)})`).join('\n');
+            const total = items.reduce((sum, i) => sum + i.price * i.qty, 0).toFixed(2);
+            document.getElementById('message').value = `Hello Skylong Cloud Store! I would like to submit a wholesale order request:\n\n${lines}\n\nEstimated Total: $${total}\n\nPlease confirm availability and shipping details.`;
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+            setTimeout(() => document.getElementById('name').focus(), 600);
+        }
+
+        renderStoreProducts();
+
+        // ==========================================
+        // SECTION 4: WHATSAPP CONTACT FORM
+        // ==========================================
         const whatsappForm = document.getElementById('whatsapp-form');
         const formFeedback = document.getElementById('form-feedback');
         const fallbackLink = document.getElementById('whatsapp-fallback-link');
@@ -615,7 +893,7 @@
 
             const name = document.getElementById('name').value.trim();
             const email = document.getElementById('email').value.trim();
-            const subject = document.getElementById('subject').value.trim();
+            const country = document.getElementById('country').value.trim();
             const message = document.getElementById('message').value.trim();
 
             const phoneNumber = '8613924018969';
@@ -623,16 +901,14 @@
                 `Hello Skylong! New website inquiry:\n\n` +
                 `*Name:* ${name}\n` +
                 `*Email:* ${email}\n` +
-                `*Subject:* ${subject}\n` +
+                `*Country/Region:* ${country}\n` +
                 `*Message:* ${message}`;
 
             const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(text)}`;
 
-            // Show feedback & provide clickable fallback link
             fallbackLink.href = whatsappUrl;
             formFeedback.classList.remove('hidden');
 
-            // Open WhatsApp in a new tab
             window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
         });
     </script>
