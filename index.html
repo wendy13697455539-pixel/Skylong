@@ -594,6 +594,27 @@
     </footer>
 
     <!-- ==========================================
+         LIGHTBOX / IMAGE VIEWER MODAL
+    =========================================== -->
+    <div id="image-lightbox" class="fixed inset-0 z-[100] hidden items-center justify-center bg-slate-950/90 backdrop-blur-sm p-4 sm:p-6 transition-opacity duration-200" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" onclick="closeLightboxOnBackdrop(event)">
+        <div class="relative w-full max-w-4xl flex flex-col items-center">
+            <!-- Close Button (×) -->
+            <button type="button" onclick="closeLightbox()" aria-label="Close image preview" class="absolute -top-12 right-0 sm:right-0 w-10 h-10 rounded-full bg-white/10 hover:bg-white/25 text-white flex items-center justify-center text-2xl leading-none transition-colors cursor-pointer">
+                &times;
+            </button>
+
+            <!-- Large Image Container -->
+            <div class="w-full max-h-[75vh] bg-slate-900/50 rounded-2xl overflow-hidden flex items-center justify-center border border-white/10 shadow-2xl p-2 sm:p-4">
+                <img id="lightbox-img" src="" alt="" class="max-w-full max-h-[70vh] w-auto h-auto object-contain rounded-lg">
+            </div>
+
+            <!-- Product Title -->
+            <p id="lightbox-title" class="mt-4 text-white font-serif font-bold text-lg sm:text-xl text-center tracking-wide px-4"></p>
+            <p class="mt-1 text-slate-400 text-xs">Click outside or press Esc to close</p>
+        </div>
+    </div>
+
+    <!-- ==========================================
          JAVASCRIPT
     =========================================== -->
     <script>
@@ -695,17 +716,27 @@
                 // Simplified card (Image + Title only) for Category 1: Daily Necessities
                 if (typeof item === 'object' && item.simple) {
                     const encodedName = encodeURIComponent(item.name);
+                    const safeName = item.name.replace(/'/g, "\\'");
+                    const fallbackUrl = `https://placehold.co/500x500/f1f5f9/1a56db?text=${encodedName}`;
                     return `
                         <div class="group flex flex-col bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300">
-                            <div class="aspect-square bg-slate-100 overflow-hidden">
+                            <div class="relative aspect-square bg-slate-50 overflow-hidden cursor-zoom-in p-2 flex items-center justify-center" onclick="openLightbox(this.querySelector('img').currentSrc || '${item.image}', '${safeName}')">
                                 <img
                                     src="${item.image}"
                                     alt="${item.name}"
-                                    class="w-full h-full object-cover img-zoom"
-                                    onerror="this.onerror=null; this.src='https://placehold.co/500x500/f1f5f9/1a56db?text=${encodedName}';"
+                                    class="w-full h-full object-contain img-zoom"
+                                    onerror="this.onerror=null; this.src='${fallbackUrl}';"
                                 >
+                                <div class="pointer-events-none absolute inset-0 bg-brand-deep/0 group-hover:bg-brand-deep/10 transition-colors flex items-center justify-center">
+                                    <span class="opacity-0 group-hover:opacity-100 transition-opacity duration-200 bg-white/95 text-brand-deep text-xs font-semibold px-3 py-1.5 rounded-full shadow-md flex items-center gap-1.5">
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"></path>
+                                        </svg>
+                                        Click to Enlarge
+                                    </span>
+                                </div>
                             </div>
-                            <div class="p-4 text-center flex-grow flex items-center justify-center">
+                            <div class="p-4 text-center flex-grow flex items-center justify-center border-t border-slate-100">
                                 <h4 class="font-serif font-bold text-sm sm:text-base text-brand-deep leading-snug">${item.name}</h4>
                             </div>
                         </div>
@@ -716,10 +747,11 @@
                 const productName = item;
                 const encodedName = encodeURIComponent(productName);
                 const safeProductName = productName.replace(/'/g, "\\'");
+                const placeholderUrl = `https://placehold.co/500x500/f1f5f9/1a56db?text=${encodedName}`;
                 return `
                     <div class="group flex flex-col bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300">
-                        <div class="relative aspect-square bg-slate-100 border-b border-dashed border-slate-300 flex flex-col items-center justify-center p-4 text-center">
-                            <img src="https://placehold.co/500x500/f1f5f9/1a56db?text=${encodedName}" alt="${productName}" class="absolute inset-0 w-full h-full object-cover opacity-20 group-hover:opacity-30 transition-opacity">
+                        <div class="relative aspect-square bg-slate-50 border-b border-dashed border-slate-300 flex flex-col items-center justify-center p-4 text-center cursor-zoom-in overflow-hidden" onclick="openLightbox('${placeholderUrl}', '${safeProductName}')">
+                            <img src="${placeholderUrl}" alt="${productName}" class="absolute inset-0 w-full h-full object-contain opacity-25 group-hover:opacity-40 img-zoom transition-opacity p-2">
                             <div class="relative z-10 flex flex-col items-center">
                                 <svg class="w-10 h-10 text-brand mb-2" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
@@ -743,173 +775,39 @@
             document.getElementById('products').scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
 
-        function backToCategories() {
-            document.getElementById('category-detail-view').classList.add('hidden');
-            document.getElementById('category-overview').classList.remove('hidden');
-            document.getElementById('products').scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }
-
-        function inquireProduct(productName) {
-            document.getElementById('message').value = `Hello Skylong Team, I am interested in ${productName}. Please share your latest catalog, MOQ, and quotation details.`;
-            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
-            setTimeout(() => document.getElementById('name').focus(), 600);
-        }
-
         // ==========================================
-        // SECTION 3: SKYLONG CLOUD STORE (MOQ 50)
+        // LIGHTBOX MODAL LOGIC
         // ==========================================
-        const MOQ = 50;
-        const storeProducts = [
-            { id: 'cs-1', name: 'Soft Facial Tissue Paper (Box)', price: 0.85, tag: 'Daily Necessities' },
-            { id: 'cs-2', name: 'Antibacterial Bar Soap (Pack)', price: 1.20, tag: 'Daily Necessities' },
-            { id: 'cs-3', name: 'Spicy Chili Powder (Sealed Bag)', price: 2.40, tag: 'Food & Condiments' },
-            { id: 'cs-4', name: 'Student Exercise Notebooks', price: 0.65, tag: 'Stationery' },
-            { id: 'cs-5', name: 'Baby Comfort Diapers (Pack)', price: 4.50, tag: 'Maternal & Infant' },
-            { id: 'cs-6', name: 'BPA-Free Baby Feeding Bottle', price: 1.95, tag: 'Maternal & Infant' }
-        ];
+        const lightbox = document.getElementById('image-lightbox');
+        const lightboxImg = document.getElementById('lightbox-img');
+        const lightboxTitle = document.getElementById('lightbox-title');
 
-        const cart = {};
-
-        function renderStoreProducts() {
-            const grid = document.getElementById('store-products-grid');
-            grid.innerHTML = storeProducts.map(item => `
-                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
-                    <div class="relative aspect-[4/3] bg-slate-100 border-b border-dashed border-slate-200 flex items-center justify-center">
-                        <img src="https://placehold.co/500x375/eff6ff/1a56db?text=${encodeURIComponent(item.name)}" alt="${item.name}" class="w-full h-full object-cover opacity-80">
-                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/90 text-[11px] font-semibold text-brand-deep shadow-sm">${item.tag}</span>
-                        <span class="absolute top-3 right-3 px-2.5 py-1 rounded-md bg-amber-500 text-[11px] font-bold text-white shadow-sm">MOQ: ${MOQ}</span>
-                    </div>
-                    <div class="p-5 flex flex-col flex-grow">
-                        <h4 class="font-serif font-bold text-lg text-brand-deep">${item.name}</h4>
-                        <p class="mt-1 text-xl font-bold text-brand">$${item.price.toFixed(2)} <span class="text-xs font-normal text-slate-500">/ piece</span></p>
-                        
-                        <div class="mt-4 flex items-center gap-2">
-                            <label for="qty-${item.id}" class="text-xs font-medium text-slate-600 shrink-0">Qty (min ${MOQ}):</label>
-                            <input type="number" id="qty-${item.id}" min="${MOQ}" value="${MOQ}" step="10" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm font-semibold text-brand-deep focus:border-brand focus:ring-2 focus:ring-brand/20 outline-none">
-                        </div>
-
-                        <button type="button" onclick="addToCart('${item.id}')" class="mt-4 w-full py-2.5 rounded-xl bg-brand-light text-brand font-semibold text-sm hover:bg-brand hover:text-white transition-colors">
-                            Add to Order
-                        </button>
-                    </div>
-                </div>
-            `).join('');
+        function openLightbox(imgSrc, title) {
+            lightboxImg.src = imgSrc;
+            lightboxImg.alt = title;
+            lightboxTitle.textContent = title;
+            lightbox.classList.remove('hidden');
+            lightbox.classList.add('flex');
+            document.body.style.overflow = 'hidden';
         }
 
-        function showStoreToast(msg, isError = false) {
-            const toast = document.getElementById('store-toast');
-            toast.textContent = msg;
-            toast.className = `mt-3 p-3 rounded-lg text-xs font-medium border ${isError ? 'bg-red-50 border-red-200 text-red-700' : 'bg-emerald-50 border-emerald-200 text-emerald-800'}`;
-            toast.classList.remove('hidden');
-            setTimeout(() => toast.classList.add('hidden'), 4000);
+        function closeLightbox() {
+            lightbox.classList.add('hidden');
+            lightbox.classList.remove('flex');
+            lightboxImg.src = '';
+            document.body.style.overflow = '';
         }
 
-        function addToCart(productId) {
-            const item = storeProducts.find(p => p.id === productId);
-            const qtyInput = document.getElementById(`qty-${productId}`);
-            const qty = parseInt(qtyInput.value, 10);
-
-            if (isNaN(qty) || qty < MOQ) {
-                qtyInput.value = MOQ;
-                showStoreToast(`Minimum Order Quantity is ${MOQ} pieces per item.`, true);
-                return;
+        function closeLightboxOnBackdrop(event) {
+            if (event.target === lightbox) {
+                closeLightbox();
             }
+        }
 
-            if (cart[productId]) {
-                cart[productId].qty += qty;
-            } else {
-                cart[productId] = { ...item, qty };
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && !lightbox.classList.contains('hidden')) {
+                closeLightbox();
             }
-
-            renderCart();
-            showStoreToast(`Added ${qty} pcs of "${item.name}" to your order.`);
-        }
-
-        function removeFromCart(productId) {
-            delete cart[productId];
-            renderCart();
-        }
-
-        function renderCart() {
-            const container = document.getElementById('cart-items-container');
-            const items = Object.values(cart);
-
-            document.getElementById('cart-item-count').textContent = `${items.length} item${items.length === 1 ? '' : 's'}`;
-
-            if (items.length === 0) {
-                container.innerHTML = `<p class="text-sm text-slate-400 text-center py-6">Your wholesale order is empty.<br>Add items (MOQ 50 pcs each) to begin.</p>`;
-                document.getElementById('cart-total-units').textContent = '0 pcs';
-                document.getElementById('cart-total-price').textContent = '$0.00';
-                return;
-            }
-
-            let totalUnits = 0;
-            let totalPrice = 0;
-
-            container.innerHTML = items.map(item => {
-                const subtotal = item.price * item.qty;
-                totalUnits += item.qty;
-                totalPrice += subtotal;
-                return `
-                    <div class="p-3 bg-white rounded-xl border border-slate-200 flex items-start justify-between gap-3">
-                        <div>
-                            <p class="text-sm font-semibold text-brand-deep leading-snug">${item.name}</p>
-                            <p class="text-xs text-slate-500 mt-0.5">${item.qty} pcs &times; $${item.price.toFixed(2)} = <strong class="text-brand">$${subtotal.toFixed(2)}</strong></p>
-                        </div>
-                        <button type="button" onclick="removeFromCart('${item.id}')" class="text-slate-400 hover:text-red-500 text-xs font-bold p-1" title="Remove">✕</button>
-                    </div>
-                `;
-            }).join('');
-
-            document.getElementById('cart-total-units').textContent = `${totalUnits.toLocaleString()} pcs`;
-            document.getElementById('cart-total-price').textContent = `$${totalPrice.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
-        }
-
-        function submitStoreOrder() {
-            const items = Object.values(cart);
-            if (items.length === 0) {
-                showStoreToast('Please add at least one product (MOQ 50 pcs) to your order first.', true);
-                return;
-            }
-
-            const lines = items.map(i => `- ${i.name}: ${i.qty} pcs ($${(i.price * i.qty).toFixed(2)})`).join('\n');
-            const total = items.reduce((sum, i) => sum + i.price * i.qty, 0).toFixed(2);
-            document.getElementById('message').value = `Hello Skylong Cloud Store! I would like to submit a wholesale order request:\n\n${lines}\n\nEstimated Total: $${total}\n\nPlease confirm availability and shipping details.`;
-            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
-            setTimeout(() => document.getElementById('name').focus(), 600);
-        }
-
-        renderStoreProducts();
-
-        // ==========================================
-        // SECTION 4: WHATSAPP CONTACT FORM
-        // ==========================================
-        const whatsappForm = document.getElementById('whatsapp-form');
-        const formFeedback = document.getElementById('form-feedback');
-        const fallbackLink = document.getElementById('whatsapp-fallback-link');
-
-        whatsappForm.addEventListener('submit', function(event) {
-            event.preventDefault();
-
-            const name = document.getElementById('name').value.trim();
-            const email = document.getElementById('email').value.trim();
-            const country = document.getElementById('country').value.trim();
-            const message = document.getElementById('message').value.trim();
-
-            const phoneNumber = '8613924018969';
-            const text = 
-                `Hello Skylong! New website inquiry:\n\n` +
-                `*Name:* ${name}\n` +
-                `*Email:* ${email}\n` +
-                `*Country/Region:* ${country}\n` +
-                `*Message:* ${message}`;
-
-            const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(text)}`;
-
-            fallbackLink.href = whatsappUrl;
-            formFeedback.classList.remove('hidden');
-
-            window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
         });
     </script>
 </body>
